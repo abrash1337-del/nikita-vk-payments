@@ -11,3 +11,9 @@ services:
         value: https://abrash1337-del.github.io
       - key: VK_SECRET_54941178
         sync: false
+      - key: VK_SECRET_54941998
+        sync: false
+      - key: VK_SECRET_54941684
+        sync: false
+      - key: VK_SECRET_54780180
+        sync: false
