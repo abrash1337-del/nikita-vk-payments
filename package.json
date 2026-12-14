@@ -1,0 +1,10 @@
+{
+  "name": "nikita-games-vk-payments",
+  "version": "1.0.0",
+  "private": true,
+  "description": "VK Payments backend (get_item / order_status_change) shared by Nikita's VK mini-games.",
+  "main": "index.js",
+  "engines": { "node": ">=18" },
+  "scripts": { "start": "node index.js", "test": "node test/server.test.js" },
+  "dependencies": { "express": "^4.19.2" }
+}

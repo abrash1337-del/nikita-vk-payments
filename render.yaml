@@ -1,0 +1,13 @@
+services:
+  - type: web
+    name: nikita-vk-payments
+    runtime: node
+    plan: free
+    buildCommand: npm install
+    startCommand: node index.js
+    healthCheckPath: /health
+    envVars:
+      - key: ALLOWED_ORIGINS
+        value: https://abrash1337-del.github.io
+      - key: VK_SECRET_54941178
+        sync: false
